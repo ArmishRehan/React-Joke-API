@@ -1,0 +1,52 @@
+.joke-container {
+  text-align: center;
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 500px;
+  background: #fdfdfd;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  font-family: Arial, sans-serif;
+}
+
+.joke-container h3 {
+  color: #ff6600;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.joke-card {
+  padding: 20px;
+  margin: 20px 0;
+  background: #fff5e6;
+  border-radius: 12px;
+  border: 2px solid #ffcc80;
+}
+
+.setup {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.punchline {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff6600;
+}
+
+.joke-btn {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.joke-btn:hover {
+  background: #e65c00;
+  transform: scale(1.05);
+}
